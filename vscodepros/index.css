@@ -1,0 +1,276 @@
+.heading{
+    width: fit-content;
+    margin:0px;
+    text-decoration:underline;
+
+}
+.navbar{
+    background:#F8F5E9;
+}
+p
+{
+    margin:0px;
+}
+/* heroSection */
+#HeroSection{
+    width: 100%;
+    Height: 80vh;
+    background:#F8F5E9;
+    border-bottom-left-radius: 35px;
+    border-bottom-right-radius: 35px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.myImageCircle{
+    border-radius: 50%;
+    height: 200px;
+    border:5px  white solid;
+}
+.HeroSectioncontent{
+    
+    width:fit-content;
+
+    flex-direction: column;
+    align-items:center;
+}
+.HeroSectioncontent p{
+ font-weight: 400;
+ font-size: 15px;
+}
+.focus-text{
+    font-weight: 600;
+    font-size: 20px;
+}
+.heroButtons{
+ background: black ;
+ color: white;
+ padding :3px 15px; 
+}
+#Aboutsection{
+ 
+ display:flex;
+ justify-content: space-between;
+ width: 85%;
+ margin: auto;
+ 
+}
+.aboutp1,.aboutP2 p{
+    width: 47%;
+
+}
+.aboutp1{
+    text-align: center;
+    
+}
+.aboutp1 img{
+ border-radius: 10px;
+}
+
+#skillsection{
+ 
+ width: 85%;
+ margin:auto;
+ display: flex;
+ flex-direction: column;
+ gap:20px;
+}
+.skillsdiv{
+ box-shadow: 4px 4px 4px rgba(0,0,0,0.25);
+ border-radius: 10px;
+ display: flex;
+ min-height:100px;
+
+}
+.skillsdiv .p1{
+
+    width :25%;
+    background:#F8F5E9;
+    text-align:center;
+    padding: 2%;
+    font-size:25px;
+    font-weight:700;
+}
+.skillsdiv .p2{
+ width:75%;
+}
+.skillslist{
+    display: flex;
+    list-style-type: none;
+    gap: 10px;
+    padding:2%;
+
+}
+.projrctsection{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+
+
+}
+
+.project{
+    width:85%;
+    display: flex;
+    
+    margin: auto;
+    padding:15px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.25);
+    border-radius:15px;
+
+}
+
+.project .p1 img{
+  
+    border-radius: 10px;
+
+}
+.project .p1{
+    width:50%;
+    text-align: center;
+}
+.githubbutton{
+    background:black;
+    color:white;
+ padding: 0px 15px;
+ font-size: 15px;
+ font-weight: 500;
+}
+.demobutton{
+    background:green;
+    color:white;
+ padding: 0px 15px;
+ font-size: 15px;
+ font-weight: 500;
+}
+.project .p2{
+    width:50%;
+}
+
+#contactsection{
+ width:85%;
+ margin :auto;
+ background: #bd99b7;
+ border-radius: 10px;
+}
+.contactdivone{
+    background: #F44336;
+    display: flex;
+    width:35%;
+    color:white;
+    align-items:center;
+    gap:15px;
+    padding:10px;
+  
+
+}
+.contactdivone .contactlogo{
+    border-radius:20px;
+
+}
+.contactdivtwo{
+    background: #017784;
+    display: flex;
+    width:35%;
+    color:white;
+    align-items:center;
+    gap:15px;
+    padding:10px;
+
+}
+.contactdivone,.contactdivtwo:hover{
+    cursor:pointer;
+}
+
+.contactbuttons{
+    margin-top: 40px;
+    display :flex;
+    gap:20px;
+    justify-content: center;
+    padding:3%;
+}
+
+#footersection{
+    background:black;
+    color:white;
+    text-align: center;
+    margin-top:5%;
+    padding: 1%;
+
+}
+
+/* mobile version*/
+@media only screen and (max-width: 768px) 
+{
+   .navbar{
+
+    width:100%;
+   }
+   #Aboutsection{
+    flex-direction: column;
+    margin:auto;
+   }
+   .aboutp1,.aboutp2{
+     width: 100;
+   }
+   .aboutp1{
+    text-align: center; 
+     
+   }
+   .aboutp1 img{
+     border-radius: 10px;
+      margin-left:70px 
+   } 
+   .skillsdiv{
+    flex-direction: column;
+
+   }
+   .skillsdiv .p1{
+
+    width :100%;
+    background:#F8F5E9;
+    text-align:center;
+    padding: 2%;
+    font-size:25px;
+    font-weight:700;
+}
+.skillsdiv .p2{
+ width:75%;
+}
+.skillslist{
+ width: 100%;
+flex-wrap:wrap;
+}
+.project{
+    flex-direction: column;
+
+}
+
+.project .p1{
+    width:100%;
+    text-align: center;
+}
+.project .p2{
+    width:100%;
+    text-align: center;
+}
+.contactbuttons{
+  
+    display :flex;
+    
+    flex-direction: column;
+}
+.contactdivone{
+    
+    display: flex;
+    width:100%;
+}
+ .contactdivtwo{
+    
+    display: flex;
+    width:100%;
+}
+
+}
+
